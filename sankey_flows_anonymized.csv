@@ -1,0 +1,9 @@
+source,target,count
+DBs_before,DBs_after,5486
+DBs_before,Inactive_users,12350
+DBs_before,VHs_after,108
+New_participants,DBs_after,24960
+New_participants,VHs_after,3826
+VHs_before,DBs_after,142
+VHs_before,Inactive_users,9273
+VHs_before,VHs_after,2751
